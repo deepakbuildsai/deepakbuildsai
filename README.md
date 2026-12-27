@@ -24,7 +24,7 @@ Mechanical engineer, then software developer, now founder. I have worked on furn
 
 ## 🧰 Tools I use
 
-**AI:** Claude · Claude Agent SDK · MCP · LangGraph · RAG · n8n · Evals
+**AI:** Claude · MCP · LangGraph · RAG · n8n · Evals
 
 **Software:** Python · Kotlin · Swift · C++ · C# · AWS · Unity · Unreal Engine
 
